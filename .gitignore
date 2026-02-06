@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.claude/
+
+# Input/output data
+input/*.csv
+output/*.csv
+
+# Sample CSVs
+FanDuel-*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+env/

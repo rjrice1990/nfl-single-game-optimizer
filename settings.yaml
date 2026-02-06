@@ -1,0 +1,49 @@
+# ============================================================
+# FanDuel NFL Single-Game Optimizer - Settings
+# ============================================================
+
+# --- Input / Output ---
+input_csv: "input/main.csv"                # Path to FanDuel player pool CSV (required)
+output_csv: "output/"               # Output path (blank = auto-generate from input filename)
+num_lineups: 34               # Number of unique lineups to generate
+
+# --- Season / Week ---
+# Leave blank to auto-detect from the CSV filename date
+season: null
+week: null
+
+# --- Player Controls ---
+lock_mvp: ""                 # Force this player as MVP in all lineups (exact name)
+lock_players: []             # Force these players into every lineup as FLEX
+#   - "Drake Maye"
+#   - "Jaxon Smith-Njigba"
+exclude_players: ["Tommy DeVito"]          # Exclude these players from all lineups
+#   - "Sam Darnold"
+
+# --- Lineup Diversity ---
+min_diff: 1                  # Minimum different players between any two lineups
+
+# --- Projection Settings ---
+no_projections: false        # Set true to skip ESPN projections and use FanDuel FPPG only
+projection_source: "espn"    # "espn" (default) or "fppg" (same as no_projections: true)
+
+# --- Injury Handling ---
+exclude_injury_statuses:     # Injury statuses to auto-exclude
+  - "IR"
+  - "O"
+  - "Out"
+include_questionable: false  # Set true to keep players marked "Q" (Questionable)
+
+# --- Salary & Lineup Rules ---
+salary_cap: 60000
+mvp_point_multiplier: 1.5
+mvp_salary_multiplier: 1.5
+
+# --- Projection Tuning ---
+opponent_adj_max: 1.10       # Max boost for easiest matchup
+opponent_adj_min: 0.90       # Max penalty for hardest matchup
+env_factor_max: 1.35         # Max game environment scaling
+env_factor_min: 0.75         # Min game environment scaling
+
+# --- Output Options ---
+verbose: false               # Print detailed projection breakdown

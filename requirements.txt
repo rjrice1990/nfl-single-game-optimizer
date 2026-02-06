@@ -1,0 +1,10 @@
+pulp>=2.7
+nfl_data_py>=0.3.0
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+thefuzz>=0.20
+python-Levenshtein>=0.21
+pyarrow>=14.0
+appdirs>=1.4
+pyyaml>=6.0
